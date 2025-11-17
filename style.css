@@ -1,1 +1,120 @@
-/* Add styles here */
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    scroll-padding-top: 11.5rem;
+    scroll-behavior: smooth;
+}
+
+:root{
+    font-size: 62.5%;
+}
+
+body{
+    font-size: 1.6rem;
+}
+
+header{
+    background:oklch(92.4% 0.12 95.746);
+    text-align: center;
+    z-index: 10;
+}
+
+.header-container{
+    max-width: 120rem;
+    margin-inline: auto;
+    text-align: center;
+    padding-block: 2rem;
+    color: #FFF;
+
+    ul {
+        list-style: none;
+        display: flex;
+        gap: 6rem;
+        justify-content: center;
+    }
+
+    a{
+        color: #FFF;
+        text-decoration: none;
+    }
+
+    li:hover{
+        transform: scale(1.1);
+        font-weight: 700;
+        transition: .4s;
+    }
+
+}
+main{
+    background: oklch(62.7% 0.265 303.9);
+    min-height: oklch(82.3% 0.12 346.018);
+}
+
+.main-container{
+    padding-block: 14.8rem 4rem;
+    max-width: 120rem;
+    margin: 0 auto;
+    text-align: center;
+
+
+h2 {
+        margin-bottom: 2rem;
+    }
+
+p{
+        max-width: 60rem;
+        margin-inline: auto;
+        line-height: 2.5rem;
+    }
+
+section{
+        margin-bottom: 4rem;
+}
+
+        div{
+            width: 6rem;
+            height: 6rem;
+            background: oklch(84.1% 0.238 128.85);
+            margin-inline: auto;
+            margin-bottom: 1rem;
+        }
+
+        .blue{
+            background: oklch(28.2% 0.091 267.935);
+        }
+
+
+    mark {
+        background: oklch(83.7% 0.128 66.29);
+    }
+}
+
+#relative{
+    .blue{
+        position: relative;
+        bottom: 3rem;
+        left: 3rem;
+        
+    }
+}
+
+#absolute {
+    .blue{
+        position: absolute;
+        top: 2rem;
+    }
+}
+
+.arrow{
+    background: oklch(92.4% 0.12 95.746);
+    width: fit-content;
+    padding: 1rem;
+    color: purple;
+    border-radius: 50%;
+    position: fixed;
+    top: 20rem;
+    bottom: 4rem;
+    right: 4rem;
+}
